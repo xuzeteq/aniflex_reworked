@@ -1,0 +1,15 @@
+.vs/
+**/.vs/
+
+bin/
+obj/
+
+*.user
+*.suo
+
+.idea/
+.vscode/
+
+.env
+.env.*
+!.env.example

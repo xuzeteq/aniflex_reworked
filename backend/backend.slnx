@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Aniflex.Api/Aniflex.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/">
+    <Project Path="src/Modules/Aniflex.Modules.Catalog/Aniflex.Modules.Catalog.csproj" />
+    <Project Path="src/Modules/Aniflex.Modules.Identity/Aniflex.Modules.Identity.csproj" />
+  </Folder>
+</Solution>

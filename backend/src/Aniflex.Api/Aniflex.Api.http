@@ -1,0 +1,11 @@
+@Aniflex.Api_HostAddress = http://localhost:5165
+
+GET {{Aniflex.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Aniflex.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
